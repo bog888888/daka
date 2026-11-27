@@ -86,7 +86,7 @@
     <button id="back" class="primary">回到我们的小空间</button>
   </div>
   <p class="note">同一台设备 <b>30 分钟内</b>反复打开算同一次，会记成"打开 N 次"。记录跟着数据一起加密、一起同步。</p>
-  <p class="ver">程序版本 v2.8.0</p>
+  <p class="ver">程序版本 v2.9.0</p>
   </div>
 </div>
 
@@ -98,7 +98,7 @@
   var FILE = 'daka.json';
   var API = 'https://api.github.com/gists/';
   var PASS = { pass:'', salt:'' };
-  var APP_VER = '2.8.0';
+  var APP_VER = '2.9.0';
 
   function cfg(){
     try{ return JSON.parse(localStorage.getItem(GIST_KEY) || 'null'); }catch(e){ return null; }
